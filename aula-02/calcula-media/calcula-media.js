@@ -17,7 +17,7 @@ const resultado = document.getElementById("resultado");
 
 resultado.innerHTML = `
     <p>Notas registradas: ${notas[0]}, ${notas[1]}, ${notas[2]}</p>
-    <h3>A média final é: <strong>${media.toFixed(2)}</strong></h3>
+    <h3>A média final é: ${media.toFixed(2)}</h3>
 `;
 
 
