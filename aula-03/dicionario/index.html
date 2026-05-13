@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicionário Inteligente</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="card">
+        <h1>Dicionário Inteligente</h1>
+        <p>Exemplo de uso da estrutura Map (mapeando objetos com chave/valor)</p>
+
+        <!-- Área de cadastro -->
+        <div class="section-cadastro">
+            <h2>Cadastrar Palavras</h2>
+            <input type="text" id="chaveNova" placeholder="Digite a palavra-chave" />
+            <input type="text" id="valorNovo" placeholder="Preencha aqui com o significado/sinônimo" />
+            <button onclick="cadastrarDefinicao()">Adicionar ao dicionário</button>
+        </div>
+
+        <!-- Área de consulta -->
+        <div class="section-consulta">
+            <h2>Consultar</h2>
+            <input type="text" id="termoBusca" placeholder="Pesquisar palavra..." />
+            <button onclick="pesquisarTermo()">Buscar</button>
+        </div>
+
+        <!-- Aqui vai aparecer o resultado -->
+         <div id="resultado-dicionario"></div>
+    </div>
+</body>
+<script src="dicionario.js"></script>
+</html>
