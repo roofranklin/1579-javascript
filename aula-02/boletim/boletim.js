@@ -27,10 +27,15 @@ function gerarBoletim () {
     // Plus: exibindo conteúdo personalizado
     let corNota = 'black';
     let status = 'Analisado';
+    let frequencia = document.getElementById("frequencia").value;
 
-    if (mediaFinal >= 6) {
+    if (mediaFinal >= 6 && frequencia >= 75) {
         corNota = 'green';
         status = 'Aprovado';
+    }
+    else if (mediaFinal >= 4 && frequencia >= 75) {
+        corNota = 'orange';
+        status = 'Recuperação';
     }
      else {
         corNota = 'red';
