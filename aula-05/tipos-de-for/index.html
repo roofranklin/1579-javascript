@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos diferentes de for</title>
+</head>
+<body>
+    <h1>Desafios com laço de repetição</h1>
+    <button onclick="tabuada()">1. Tabuada (for classico)</button>
+    <button onclick="listaConvidados()">2. Lista de convidados (for-of)</button>
+    <button onclick="inspecionarCarro()">3. Inpecionando o carro (for-in)</button>
+</body>
+<script>
+    // 1. Tabuada com for classico
+    function tabuada() {
+        const numero = prompt("Digite um número para ver sua respectiva tabuada:");
+        if(numero === null || numero === "" || isNaN(numero)) {
+            alert("Por favor, digite um número válido!");
+            return;
+        }
+
+        const num = parseInt(numero);
+        console.log(`--- Tabuada do ${num} ---`);
+        for (let i = 1; i <= 10; i++) {
+            console.log(`${num} x ${i} = ${num * i }`);
+        }
+    }
+
+    // 2. Lista de convidados (for-of)
+    function listaConvidados() {
+        let convidados = ['Ana', 'Bia', 'Carlos', 'Daniel', 'Edu'];
+
+        for (const nome of convidados) {
+            if(nome === 'Carlos') {
+                alert("Carlos é o penetra!");
+            } else {
+                alert(`Seja bem vindo ${nome}!`);
+            }
+        }
+    }
+
+    // 3. Inpecionando o carro (for-in)
+    function inspecionarCarro() {
+        const carro = {
+            marca: "Fiat",
+            modelo: "Uno",
+            ano: 2002,
+            cor: "branco"
+        }
+
+        console.log("--- Detalhes do carro ---");
+        for (const caracteristica in carro) {
+            console.log(`${caracteristica}: ${carro[caracteristica]}`);
+        }
+    }
+</script>
+</html>
