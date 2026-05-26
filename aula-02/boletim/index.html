@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de notas</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Portal do Aluno</h1>
+        <div class="form-aluno">
+            <label for="nome">Nome do aluno</label>
+            <input type="text" id="nome" placeholder="Digite o nome completo" />
+
+            <label for="nota1">Nota da prova 01 (Peso 2):</label>
+            <input type="number" id="nota1" placeholder="0.0" />
+
+            <label for="nota2">Nota da prova 02 (Peso 3):</label>
+            <input type="number" id="nota2" placeholder="0.0" />
+
+            <label for="nota3">Nota da prova 03 (Peso 5):</label>
+            <input type="number" id="nota3" placeholder="0.0" />
+
+            <label for="frequencia">Frequência (%):</label>
+            <input type="number" id="frequencia" placeholder="0.0" />
+
+            <button onclick="gerarBoletim()">Lançar notas</button>
+        </div>
+        <!-- O resultado vai aparecer aqui dentro -->
+        <div id="boletim-area"></div>
+    </div>    
+</body>
+<script src="boletim.js"></script>
+</html>
